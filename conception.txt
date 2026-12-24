@@ -1,0 +1,14 @@
+ParcInformatique 1 ---- possède ---- 0..n Equipement (abstraite)
+                                           ^
+                         +-----------------+-----------------+
+                         |                 |                 |
+                    PosteTravail        Serveur       EquipementReseau
+
+Equipement : id, numeroSerie, marque, modele, anneeAcquisition,
+             prixAchat, etat, prochainId, nbEquipementsActifs
+             changerEtat(), afficherInfos(), calculerCoutMaintenance(), getCategorie()
+PosteTravail : os, ramGo, utilisateur, affecterUtilisateur()
+Serveur : nbCoeurs, stockageTo, estVirtualise
+EquipementReseau : nbPorts, debitGbps, adresseIP
+ParcInformatique : vector<unique_ptr<Equipement>>, ajouter, rechercher,
+                   supprimer, afficher, calculer les totaux
